@@ -1,0 +1,40 @@
+name: Feature request
+description: Propose a capability, provider integration or workflow.
+labels: [enhancement]
+body:
+  - type: textarea
+    id: problem
+    attributes:
+      label: Problem
+      description: What are you trying to do, and what blocks you today?
+    validations:
+      required: true
+  - type: textarea
+    id: proposal
+    attributes:
+      label: Proposal
+      description: Describe the smallest useful version.
+    validations:
+      required: true
+  - type: textarea
+    id: security
+    attributes:
+      label: Security and permissions
+      description: What new access would this grant, who can use it, and how is it revoked?
+    validations:
+      required: true
+  - type: dropdown
+    id: area
+    attributes:
+      label: Area
+      options:
+        - Files
+        - Shell/processes
+        - Local agents
+        - Desktop/GUI
+        - Fleet
+        - Provider integration
+        - Panel/UX
+        - Documentation
+    validations:
+      required: true
