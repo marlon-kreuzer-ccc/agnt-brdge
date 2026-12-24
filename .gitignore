@@ -1,0 +1,41 @@
+# Local configuration and secrets
+config.json
+*.local.json
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.p12
+*.pfx
+id_rsa*
+id_ed25519*
+
+# Runtime data
+logs/
+data/
+artifacts/
+audit/
+*.jsonl
+*.log
+
+# Python
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.venv/
+venv/
+
+# Go / Node / editors
+node_modules/
+dist/
+build/
+.DS_Store
+.idea/
+.vscode/
+*.swp
+
+# Test and release output
+coverage/
+*.coverprofile
+release/
