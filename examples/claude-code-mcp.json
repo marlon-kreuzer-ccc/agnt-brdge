@@ -1,0 +1,1 @@
+{"mcpServers":{"agent-bridge":{"headers":{"Authorization":"Bearer ${AGENT_BRIDGE_TOKEN}"},"type":"http","url":"https://your-private-bridge.example/mcp"}}}
